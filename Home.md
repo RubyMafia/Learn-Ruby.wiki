@@ -8,7 +8,7 @@ In this wiki you'll learn the basics of Ruby but also more advanced topics. All 
 
 :100: **Where to start?** <u>[Jump to the index to start learning Ruby!](./index)</u>
 
-If you are new to Ruby. Check out [this course](https://www.coursera.org/learn/ruby-on-rails-intro). Most of the content and structure of this wiki is made based on this course.
+If you are new to Ruby. Check out <a href="https://www.coursera.org/learn/ruby-on-rails-intro" target="_blank">this course</a>. Most of the content and structure of this wiki is made based on this course.
 
 Happy-coding<br />
 RubyMafia.
