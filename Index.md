@@ -1,5 +1,3 @@
-![](https://avatars0.githubusercontent.com/u/17855647?v=3&s=200)
-
 ### Ruby wiki index
 
 * Introduction
