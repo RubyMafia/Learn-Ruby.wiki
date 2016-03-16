@@ -1,3 +1,5 @@
+![](https://avatars0.githubusercontent.com/u/17855647?v=3&s=200)
+
 # A warm welcome to Ruby Wiki!
 
 Welcome to the Ruby wiki!
