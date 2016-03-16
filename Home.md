@@ -1,6 +1,6 @@
-# A warm welcome to our Wiki!
+# A warm welcome to Ruby Wiki!
 
-Welcome to the Ruby-Basics wiki!
+Welcome to the Ruby wiki!
 
 In this wiki you'll learn the basics of Ruby but also more advanced topics. All the chapters will include Sample code to let you understand and execute the examples on your terminal.
 
